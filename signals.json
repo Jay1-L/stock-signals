@@ -1,18 +1,18 @@
 {
- "asOf": "2026-11-28",
+ "asOf": "2026-11-30",
  "count": 0,
  "meta": {
   "krSource": "KRX",
-  "krListed": 2543,
+  "krListed": 2544,
   "usListed": 510,
   "warnings": [],
   "regime": {
    "KR": {
     "bull": false,
-    "ma10Rising": false,
+    "ma10Rising": true,
     "ma20Rising": false,
     "ma10AboveMa20": false,
-    "close": 4915.68,
+    "close": 5221.17,
     "index": "KOSPI"
    },
    "US": {
@@ -20,7 +20,7 @@
     "ma10Rising": false,
     "ma20Rising": false,
     "ma10AboveMa20": false,
-    "close": 7297.49,
+    "close": 7344.73,
     "index": "S&P500"
    }
   },
