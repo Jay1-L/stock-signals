@@ -1,5 +1,5 @@
 {
- "asOf": "2026-11-30",
+ "asOf": "2026-12-01",
  "count": 0,
  "meta": {
   "krSource": "KRX",
@@ -12,7 +12,7 @@
     "ma10Rising": true,
     "ma20Rising": false,
     "ma10AboveMa20": false,
-    "close": 5221.17,
+    "close": 5296.42,
     "index": "KOSPI"
    },
    "US": {
