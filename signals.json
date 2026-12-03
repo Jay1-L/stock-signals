@@ -10,9 +10,9 @@
    "KR": {
     "bull": false,
     "ma10Rising": true,
-    "ma20Rising": false,
+    "ma20Rising": true,
     "ma10AboveMa20": false,
-    "close": 5348.86,
+    "close": 5518.27,
     "index": "KOSPI"
    },
    "US": {
@@ -20,7 +20,7 @@
     "ma10Rising": true,
     "ma20Rising": false,
     "ma10AboveMa20": false,
-    "close": 7401.26,
+    "close": 7405.97,
     "index": "S&P500"
    }
   },
