@@ -12,7 +12,7 @@
     "ma10Rising": true,
     "ma20Rising": true,
     "ma10AboveMa20": false,
-    "close": 5518.27,
+    "close": 5241.55,
     "index": "KOSPI"
    },
    "US": {
@@ -20,7 +20,7 @@
     "ma10Rising": true,
     "ma20Rising": false,
     "ma10AboveMa20": false,
-    "close": 7405.98,
+    "close": 7296.29,
     "index": "S&P500"
    }
   },
