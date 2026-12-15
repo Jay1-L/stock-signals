@@ -1,26 +1,28 @@
 {
- "asOf": "2026-12-12",
+ "asOf": "2026-12-15",
  "count": 0,
  "meta": {
-  "krSource": "KRX",
-  "krListed": 2545,
+  "krSource": "KIND",
+  "krListed": 2659,
   "usListed": 510,
-  "warnings": [],
+  "warnings": [
+   "시가총액 정보를 제공하지 않는 목록 소스를 사용해 한국 종목의 시총 필터가 동작하지 않아요."
+  ],
   "regime": {
    "KR": {
     "bull": false,
-    "ma10Rising": true,
-    "ma20Rising": false,
+    "ma10Rising": false,
+    "ma20Rising": true,
     "ma10AboveMa20": true,
-    "close": 5064.32,
+    "close": 5131.24,
     "index": "KOSPI"
    },
    "US": {
     "bull": false,
     "ma10Rising": false,
     "ma20Rising": false,
-    "ma10AboveMa20": true,
-    "close": 7066.17,
+    "ma10AboveMa20": false,
+    "close": 6984.58,
     "index": "S&P500"
    }
   },
