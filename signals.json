@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-16",
+ "asOf": "2026-12-17",
  "count": 0,
  "meta": {
   "krSource": "KRX",
@@ -20,7 +20,7 @@
     "ma10Rising": false,
     "ma20Rising": false,
     "ma10AboveMa20": false,
-    "close": 6980.89,
+    "close": 6974.08,
     "index": "S&P500"
    }
   },
