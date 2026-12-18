@@ -4,25 +4,23 @@
  "meta": {
   "krSource": "KRX",
   "krListed": 2546,
-  "usListed": 9,
-  "warnings": [
-   "미국 S&P500 목록을 불러오지 못해 일부 종목만 스캔했어요."
-  ],
+  "usListed": 510,
+  "warnings": [],
   "regime": {
    "KR": {
     "bull": false,
     "ma10Rising": false,
     "ma20Rising": true,
     "ma10AboveMa20": true,
-    "close": 5153.66,
+    "close": 5150.48,
     "index": "KOSPI"
    },
    "US": {
     "bull": false,
     "ma10Rising": false,
-    "ma20Rising": false,
+    "ma20Rising": true,
     "ma10AboveMa20": false,
-    "close": 7196.6,
+    "close": 7272.15,
     "index": "S&P500"
    }
   },
