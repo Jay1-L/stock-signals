@@ -1,11 +1,13 @@
 {
- "asOf": "2026-12-17",
+ "asOf": "2026-12-18",
  "count": 0,
  "meta": {
   "krSource": "KRX",
-  "krListed": 2545,
-  "usListed": 510,
-  "warnings": [],
+  "krListed": 2546,
+  "usListed": 9,
+  "warnings": [
+   "미국 S&P500 목록을 불러오지 못해 일부 종목만 스캔했어요."
+  ],
   "regime": {
    "KR": {
     "bull": false,
@@ -20,7 +22,7 @@
     "ma10Rising": false,
     "ma20Rising": false,
     "ma10AboveMa20": false,
-    "close": 7130.44,
+    "close": 7196.6,
     "index": "S&P500"
    }
   },
