@@ -1,9 +1,9 @@
 {
- "asOf": "2026-12-22",
+ "asOf": "2026-12-23",
  "count": 0,
  "meta": {
   "krSource": "KRX",
-  "krListed": 2547,
+  "krListed": 2548,
   "usListed": 510,
   "warnings": [],
   "regime": {
@@ -20,7 +20,7 @@
     "ma10Rising": true,
     "ma20Rising": true,
     "ma10AboveMa20": false,
-    "close": 7284.87,
+    "close": 7318.07,
     "index": "S&P500"
    }
   },
